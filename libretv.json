@@ -1,175 +1,175 @@
 {
   "cache_time": 7200,
   "api_site": {
-    "db9a": {
+    "d2rb": {
       "name": "赞助影剧资源网采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / 赤兔CMS电影 / 电视剧 / 动漫 / 综艺 / 体育 / 短视频 / 新闻",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod"
     },
-    "dkgo": {
+    "rsli": {
       "name": "赞助如意资源网采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / 赤兔CMS / API电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "https://cj.rycjapi.com/api.php/provide/vod"
     },
-    "6i3l": {
+    "m4yc": {
       "name": "赞助维密资源站采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / API其他",
       "api": "https://api.weimi11.xyz/api.php/provide/vod"
     },
-    "ru4m": {
+    "0pm1": {
       "name": "赞助星夜资源站采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / 赤兔CMS / API其他",
       "api": "https://xyezy.com/api.php/provide/vod"
     },
-    "iod7": {
+    "8vu0": {
       "name": "赞助黑料资源网采集接口大全苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / 赤兔CMS / API小说 / 其他",
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod"
     },
-    "3efc": {
+    "s6wj": {
       "name": "赞助红牛资源采集地址苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / 赤兔CMS电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod"
     },
-    "l5ej": {
+    "ur7p": {
       "name": "赞助光速资源站采集接口地址苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / 赤兔CMS电影 / 电视剧 / 动漫 / 综艺 / 体育 / 短视频 / 其他",
       "api": "https://api.guangsuapi.com/api.php/provide/vod"
     },
-    "p2gz": {
+    "lccg": {
       "name": "赞助速播资源采集规则地址苹果cms / 海洋cms / 飞飞cms / 赞片CMS / 赤兔CMS电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "https://subocj.com/api.php/provide/vod"
     },
-    "2iew": {
+    "mjye": {
       "name": "赞助豪华资源网采集接口地址苹果cms / 海洋cms / 飞飞cms / 马克斯CMS电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
       "api": "https://hhzyapi.com/api.php/provide/vod"
     },
-    "yxt4": {
+    "d04h": {
       "name": "赞助虎牙资源采集网采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS电影 / 电视剧 / 动漫 / 综艺 / 体育 / 短视频",
       "api": "https://www.huyaapi.com/api.php/provide/vod"
     },
-    "91y1": {
+    "gytt": {
       "name": "赞助爱奇艺资源站采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
       "api": "https://www.iqiyizyapi.com/api.php/provide/vod"
     },
-    "4e8t": {
+    "mpl1": {
       "name": "赞助奶香香资源站采集接口API小说 / 其他",
       "api": "https://Naixxzy.com/api.php/provide/vod"
     },
-    "ufrh": {
+    "s5b0": {
       "name": "赞助魔都动漫资源采集网采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS电影 / 电视剧 / 动漫 / 综艺",
       "api": "https://www.mdzyapi.com/api.php/provide/vod"
     },
-    "ajvi": {
+    "5sq4": {
       "name": "赞助奥斯卡资源API采集接口大全苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / API小说 / 其他",
       "api": "https://aosikazy.com/api.php/provide/vod"
     },
-    "ivts": {
+    "inyl": {
       "name": "赞助玉兔资源采集接口API小说 / 其他",
       "api": "https://apiyutu.com/api.php/provide/vod"
     },
-    "s995": {
+    "34d2": {
       "name": "赞助ikun资源网采集接口API电影 / 电视剧 / 动漫 / 小说",
       "api": "https://ikunzyapi.com/api.php/provide/vod"
     },
-    "cm0h": {
+    "wvq0": {
       "name": "茅台资源站采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / 赤兔CMS / API电影 / 电视剧 / 动漫 / 综艺 / 体育 / 舞蹈 / 新闻",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod"
     },
-    "83rs": {
+    "19qr": {
       "name": "吉吉资源采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS / API电影 / 电视剧 / 动漫 / 综艺",
       "api": "http://caiji.jjzyapi.com/api.php/provide/vod"
     },
-    "al3e": {
+    "po2g": {
       "name": "新芒果资源站采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS电影 / 电视剧 / 动漫 / 综艺",
       "api": "https://caiji.mgzyapi.com/api.php/provide/vod"
     },
-    "00hy": {
+    "j5xg": {
       "name": "厂长资源采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS电影 / 电视剧 / 动漫 / 综艺",
       "api": "https://api.changzhang.tv/api.php/provide/vod"
     },
-    "5mkf": {
+    "qiks": {
       "name": "大众资源采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS / 赤兔CMS / API电影 / 电视剧 / 动漫 / 综艺",
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod"
     },
-    "i87v": {
+    "0mje": {
       "name": "UU资源网采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / API电影 / 电视剧 / 动漫 / 综艺",
       "api": "http://localhost/api.php/provide/vod"
     },
-    "2i6w": {
+    "ie4r": {
       "name": "西瓜资源采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS电影 / 电视剧 / 动漫 / 综艺",
       "api": "https://caiji.xgzyapi.com/api.php/provide/vod"
     },
-    "9cbv": {
+    "ewyo": {
       "name": "无水印资源网采集接口苹果cms / 海洋cms / API电影 / 电视剧 / 动漫 / 短视频",
       "api": "https://api.wsyzy.net/api.php/provide/vod"
     },
-    "9ilk": {
+    "7izs": {
       "name": "猫眼资源站采集接口苹果cms电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
       "api": "https://api.maoyanapi.top/api.php/provide/vod"
     },
-    "z1wq": {
+    "wyl8": {
       "name": "OK资源采集网采集接口苹果cms电影 / 电视剧 / 动漫 / 综艺 / 小说 / 体育 / 直播 / 其他",
       "api": "http://api.okzyw.net/api.php/provide/vod"
     },
-    "qt7m": {
+    "688v": {
       "name": "U酷资源网采集地址苹果cms / 海洋cms电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "https://api.ukuapi88.com/api.php/provide/vod"
     },
-    "2nnh": {
+    "0265": {
       "name": "量子资源网资源采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS / 赤兔CMS / API电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "https://cj.lziapi.com/api.php/provide/vod"
     },
-    "u2bv": {
+    "gkz0": {
       "name": "最大资源网采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / API电影 / 电视剧 / 动漫 / 综艺 / 小说 / 体育 / 直播 / 其他",
       "api": "https://api.zuidapi.com/api.php/provide/vod"
     },
-    "17jl": {
+    "jyav": {
       "name": "天涯影视资源网采集接口苹果cms / 海洋cms / 飞飞cms电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
       "api": "https://tyyszyapi.com/api.php/provide/vod"
     },
-    "fupf": {
+    "vf9z": {
       "name": "电影天堂采集综合资源接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod"
     },
-    "cj41": {
+    "o3zu": {
       "name": "百度资源采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / 赤兔CMS电影 / 电视剧 / 动漫 / 综艺 / 体育 / 短视频 / 其他",
       "api": "https://api.apibdzy.com/api.php/provide/vod"
     },
-    "z0eb": {
+    "7xgf": {
       "name": "鸭鸭（丫丫）资源网采集接口API电影 / 电视剧 / 动漫 / 综艺 / 小说 / 体育 / 其他",
       "api": "https://cj.yayazy.net/api.php/provide/vod"
     },
-    "99cm": {
+    "wrv4": {
       "name": "牛牛资源网采集接口苹果cms电影 / 电视剧 / 动漫 / 综艺 / 小说 / 体育 / 其他",
       "api": "https://api.niuniuzy.me/api.php/provide/vod"
     },
-    "fx4b": {
+    "4c0b": {
       "name": "360资源站采集接口苹果cms / 海洋cms / 飞飞cms / 赤兔CMS电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "https://360zyzz.com/api.php/provide/vod"
     },
-    "xlk4": {
+    "s424": {
       "name": "极速资源网采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS / API电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "https://jszyapi.com/api.php/provide/vod"
     },
-    "1oif": {
+    "w24z": {
       "name": "暴风资源网采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "https://bfzyapi.com/api.php/provide/vod"
     },
-    "ygc2": {
+    "0ypm": {
       "name": "大地资源采集接口苹果cms小说 / 其他",
       "api": "https://dadiapi.com/api.php/provide/vod"
     },
-    "sdpy": {
+    "jx0h": {
       "name": "非凡资源网采集接口API电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "http://api.ffzyapi.com/api.php/provide/vod"
     },
-    "516f": {
+    "3a0p": {
       "name": "麒麟资源站全站采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS / API电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "http://www.qilinzyz.com/api.php/provide/vod"
     },
-    "3xju": {
+    "305a": {
       "name": "无尽资源网采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS电影 / 电视剧 / 动漫 / 综艺 / 短视频",
       "api": "https://api.wujinapi.me/api.php/provide/vod"
     },
-    "zdr0": {
+    "orcx": {
       "name": "久久热资源网采集接口苹果cms / 海洋cms / 飞飞cms / 赞片CMS小说 / 其他",
       "api": "https://99reapi.com/api.php/provide/vod"
     },
-    "73oj": {
+    "jf8t": {
       "name": "极品资源网采集接口苹果cms / 海洋cms / 飞飞cms / 马克斯CMS / 赞片CMS / 赤兔CMS电影 / 其他",
       "api": "https://jipinzyapi.com/api.php/provide/vod"
     }
